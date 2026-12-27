@@ -1,6 +1,6 @@
 <div align="center">
 
-# SporeBit Arcade
+# SporeBit
 
 **Building By Bits.**
 
@@ -8,19 +8,16 @@
 
 ---
 
-## About SporeBit Arcade
+## About SporeBit
 
-SporeBit Arcade is an independent platform dedicated to the
+SporeBit is an independent platform dedicated to the
 development, distribution, and preservation of original
 browser-based games.
 
-Created and maintained by Ângelo Gabriel, SporeBit brings
+Created and maintained by Ângelo Melquíades, SporeBit brings
 together programming, creativity, and game design in a
-single digital space where players can discover and enjoy
-independently developed games.
-
-The platform was founded on a simple idea: playing a game
-should be as straightforward as opening a browser.
+single digital space where players can enjoy
+independent web developed games.
 
 Each title is developed individually, with its own identity,
 mechanics, and creative direction, contributing to a growing
@@ -28,18 +25,14 @@ collection of interactive experiences.
 
 ## Purpose
 
-The primary purpose of SporeBit Arcade is to provide a
+The primary purpose of SporeBit is to provide a
 centralized and accessible library of independently
 developed games.
 
-The platform serves as a permanent home for original
-creations, allowing players to explore different genres,
+The platform serves as a home for original creations,
+allowing players to explore different genres,
 discover new experiences, and follow the evolution of
 each title over time.
-
-SporeBit also provides a space for creative experimentation,
-where new mechanics, visual concepts, and programming
-techniques can be explored through game development.
 
 Its long-term goal is to build a recognizable collection
 of games that remains accessible, enjoyable, and easy
@@ -47,7 +40,7 @@ to navigate.
 
 ## Independent Development
 
-SporeBit Arcade is entirely developed and maintained by
+SporeBit is entirely developed and maintained by
 a single developer.
 
 From the earliest concepts to the final implementation,
@@ -65,7 +58,7 @@ through technology.
 
 ## Game Library
 
-The game library is the central component of SporeBit Arcade.
+The game library is the central component of SporeBit.
 
 It is designed to organize all available titles in one
 place, providing direct access to games and relevant
@@ -85,19 +78,6 @@ Each game entry is intended to include:
 
 New titles will be introduced as development progresses
 and each game reaches a playable and stable state.
-
-## Development Philosophy
-
-SporeBit follows a development philosophy centered on
-functionality, reliability, usability, and creative freedom.
-
-These principles guide both the platform and the games
-distributed through it.
-
-### Functionality
-
-Every feature should have a clear purpose and contribute
-to the overall experience.
 
 ### Reliability
 
@@ -152,7 +132,7 @@ through creativity, patience, and development.
 
 ## Technologies
 
-SporeBit Arcade is initially designed around modern
+SporeBit is initially designed around modern
 web technologies, allowing games to run directly
 within supported browsers.
 
@@ -179,7 +159,7 @@ to support:
 
 - Direct browser access
 - No mandatory installation
-- No mandatory registration
+- Mandatory registration (for access control)
 - Keyboard and mouse controls
 - Touchscreen compatibility
 - Responsive layouts
@@ -190,7 +170,7 @@ individual titles.
 
 ## Future Development
 
-SporeBit Arcade is designed to evolve gradually as
+SporeBit is designed to evolve gradually as
 new games, technologies, and creative opportunities
 emerge.
 
@@ -212,7 +192,7 @@ game and the direction of the platform.
 
 This repository contains the source code, resources,
 documentation, and technical foundation of the official
-SporeBit Arcade website.
+SporeBit website.
 
 Its primary responsibilities include maintaining the
 platform interface, organizing the game library,
@@ -236,7 +216,7 @@ titles are completed and released.
 
 ## Ownership and Copyright
 
-SporeBit Arcade is independently created and maintained
+SporeBit is independently created and maintained
 by Ângelo Melquíades.
 
 Unless otherwise stated, all original source code,
@@ -251,7 +231,7 @@ to their respective licenses.
 
 <div align="center">
 
-**SporeBit Arcade**
+**SporeBit**
 
 Independent games. Original experiences.
 
